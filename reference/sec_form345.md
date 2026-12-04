@@ -27,7 +27,7 @@ sec_form345(year, quarter = 1:4, table = NULL)
 
 - table:
 
-  (`NULL` \| [`character()`](https://rdrr.io/r/base/character.html))  
+  ([`character()`](https://rdrr.io/r/base/character.html) \| `NULL`)  
   Table names to return. Valid names are `"deriv_holding"`,
   `"deriv_trans"`, `"footnotes"`, `"nonderiv_holding"`,
   `"nonderiv_trans"`, `"owner_signature"`, `"reportingowner"`, and
