@@ -6,7 +6,7 @@
 #'   The year(s) of the filing (e.g. `2024` or `2023:2024`).
 #' @param quarter (`integer()`)\cr
 #'   The fiscal quarter(s). Must be between 1 and 4. Default `1:4`.
-#' @param table (`NULL` | `character()`)\cr
+#' @param table (`character()` | `NULL`)\cr
 #'   Table names to return. Valid names are `"deriv_holding"`, `"deriv_trans"`,
 #'   `"footnotes"`, `"nonderiv_holding"`, `"nonderiv_trans"`, `"owner_signature"`,
 #'   `"reportingowner"`, and `"submission"`. Default `NULL`. If `NULL`, all tables are returned.

@@ -16,7 +16,7 @@ The year(s) of the filing (e.g. \code{2024} or \code{2023:2024}).}
 \item{quarter}{(\code{integer()})\cr
 The fiscal quarter(s). Must be between 1 and 4. Default \code{1:4}.}
 
-\item{table}{(\code{NULL} | \code{character()})\cr
+\item{table}{(\code{character()} | \code{NULL})\cr
 Table names to return. Valid names are \code{"deriv_holding"}, \code{"deriv_trans"},
 \code{"footnotes"}, \code{"nonderiv_holding"}, \code{"nonderiv_trans"}, \code{"owner_signature"},
 \code{"reportingowner"}, and \code{"submission"}. Default \code{NULL}. If \code{NULL}, all tables are returned.}
